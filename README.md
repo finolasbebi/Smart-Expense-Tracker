@@ -5,6 +5,9 @@ Smart Expense Tracker is a Python-based
 application used to manage and analyse
 daily expenses.
 
+## Live demo
+https://smart-expense-tracker-njkznz3ncxkvqjjj5p6byy.streamlit.app/
+
 ## Technologies Used
 - Python
 - Streamlit
@@ -14,7 +17,7 @@ daily expenses.
 - Add daily expenses
 - View total expenses
 - Monthly expense analysis
-- Category-wise pie chart
+- Category-wise bar chart 
 - Bar chart visualization
 - Delete expense records
 
