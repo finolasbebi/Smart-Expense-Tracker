@@ -117,7 +117,7 @@ category_data = monthly_data.groupby(
 st.bar_chart(category_data)
 
     # Bar chart
-    st.subheader("📈 Monthly Spending Chart")
+st.subheader("📈 Monthly Spending Chart")
 
     st.bar_chart(category_data)
 
