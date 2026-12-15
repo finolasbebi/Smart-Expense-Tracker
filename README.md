@@ -9,7 +9,6 @@ daily expenses.
 - Python
 - Streamlit
 - Pandas
-- Matplotlib
 
 ## Features
 - Add daily expenses
