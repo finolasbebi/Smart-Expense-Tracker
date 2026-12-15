@@ -1,8 +1,6 @@
-
 import streamlit as st
 import pandas as pd
 import os
-import matplotlib.pyplot as plt
 from datetime import date
 
 st.set_page_config(
@@ -109,26 +107,14 @@ if not df.empty:
 
     st.metric("Selected Month Total", f"₹{monthly_total:,.2f}")
 
-    # Pie chart
-    st.subheader("🥧 Category-wise Expense Analysis")
+   # Category-wise Expense Analysis
+st.subheader("Category-wise Expense Analysis")
 
-    category_data = monthly_data.groupby(
-        "Category"
-    )["Amount"].sum()
+category_data = monthly_data.groupby(
+    "Category"
+)["Amount"].sum()
 
-    fig, ax = plt.subplots()
-
-    ax.pie(
-        category_data,
-        labels=category_data.index,
-        autopct="%1.1f%%",
-        startangle=90
-    )
-
-    ax.set_title("Monthly Expense Distribution")
-
-    st.pyplot(fig)
-    plt.close(fig)
+st.bar_chart(category_data)
 
     # Bar chart
     st.subheader("📈 Monthly Spending Chart")
